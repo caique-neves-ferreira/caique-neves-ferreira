@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/caique-neves-ferreira">
+  <a href="https://linkedin.com/in/caique-ferreira-neves">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:caiquenevesdesenvolvimento@gmail.com">
