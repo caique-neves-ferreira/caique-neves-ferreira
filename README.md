@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Caíque Neves Ferreira 👋</h1>
 
 <p align="center">
-  <b>Senior .NET Backend Engineer</b> · 14+ years building mission-critical distributed systems<br>
-  Fintech · Retail · Healthcare · Public Sector<br>
+  <b>Senior .NET Engineer · Core Banking & Payments</b> · 15 years building mission-critical backend systems<br>
+  Banking · Payments · Retail · Public Sector<br>
   Recife, Brazil (UTC-3) — full overlap with US business hours · available as a contractor (PJ / EOR)
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/caique-ferreira-neves">
+  <a href="https://linkedin.com/in/caique-neves-ferreira">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:caiquenevesdesenvolvimento@gmail.com">
@@ -17,35 +17,46 @@
 
 ---
 
-I design and build **event-driven architectures** with **Apache Kafka**, cloud-native microservices on **AWS / Azure / GCP**, and high-scale .NET platforms processing **30M+ events/month**. Currently focused on integrating **LLMs (OpenAI)** into real engineering workflows — automated PR review, document generation, and developer tooling.
+I build backend systems for **banks and payments** with C# and .NET: integrations with the **Matera core banking** platform, **PIX**, bank slip (**boleto**) collection, **CNAB** payment files, credit analysis and **Central Bank of Brazil (Bacen)** regulatory reporting — at **Banco CSF (Grupo Carrefour)**, **Banco ABC Brasil** and **Banco Money**. I also design **event-driven architectures** with **Apache Kafka** on **AWS**, processing **30M+ events/month**, and use **LLMs (Claude, OpenAI)** in day-to-day engineering, including an automated PR review agent.
 
 ## 🚀 Core Stack
 
 ![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+## 🏦 Banking & Payments
+
+| Area | What I delivered |
+|---|---|
+| Core banking | .NET integrations with the **Matera** core, keeping account and card data consistent across the bank's satellite systems |
+| Collections | End-to-end **boleto** flow: issuing and registering slips with Matera and Bradesco, and payment settlement |
+| PIX | PIX features in banking systems; **Saga orchestration + Circuit Breaker** to handle delayed bank confirmations |
+| Bacen regulatory | Historical card-invoice reporting, unclaimed customer balances (SVR) and **Cadastro Positivo** with real-time credit-bureau integration |
+| Credit | Credit-approval analysis with credit bureaus and Bacen; collateral (guarantees) module for corporate and agribusiness clients |
+| Payment files | **CNAB** remittance files for payment orders and bank-return processing (TRF5) |
 
 ## 📊 Proven Impact
 
 | Metric | Result |
 |---|---|
-| 💰 Cost reduction | BRL 400K/year (~US$70K) — legacy SMS gateway replaced by an in-house Kafka platform |
-| 📨 Event throughput | 30M+ events/month with high availability |
-| ☁️ Cloud optimization | ~20% AWS spend reduction in 4 months via rightsizing and reserved instances |
-| 🧪 Test coverage | 42% → 85%, cutting production incidents by ~50% |
-| ⚡ Performance | 30% gains on business-critical systems |
+| 💰 Cost reduction | BRL 400K/year (~US$70K) on the card notifications platform at Banco CSF |
+| 📨 Event throughput | 30M+ events/month — platform evolved from RabbitMQ to Kafka with priority topics |
+| ⏱️ Real-time status | Order status in e-commerce went from a 2–3 hour delay to real time (event-driven integration) |
+| ☁️ Cloud optimization | ~20% AWS spend reduction |
 | 😊 Customer satisfaction | +30% CSAT after the messaging platform migration |
+| 🤖 Process automation | BRL 200K/year saved with an RPA for financial controllership (Grupo Moura) |
 
 ## 🔥 Featured Projects
 
@@ -60,30 +71,32 @@ I design and build **event-driven architectures** with **Apache Kafka**, cloud-n
 ```
 ┌──────────────────────────────────────────────────┐
 │               Application Layer                  │
-│        .NET 8  │  Clean Arch  │  CQRS  │  DDD    │
+│   .NET 8  │  Clean Architecture  │  DDD  │  BFF  │
 ├──────────────────────────────────────────────────┤
 │              Messaging & Events                  │
-│        Apache Kafka  │  RabbitMQ  │  Workers     │
+│  Apache Kafka  │  RabbitMQ  │  SQS/SNS  │ Workers│
+├──────────────────────────────────────────────────┤
+│                  Resilience                      │
+│  Saga  │  Circuit Breaker  │  Idempotency │ Retry│
 ├──────────────────────────────────────────────────┤
 │            Infrastructure & Cloud                │
-│    AWS / Azure / GCP  │  K8s  │  Docker  │  IaC  │
+│      AWS (ECS)  │  Azure  │  Kubernetes │ Docker │
 ├──────────────────────────────────────────────────┤
 │               Observability                      │
-│      Grafana  │  CloudWatch  │  OpenTelemetry    │
+│             Datadog  │  CloudWatch               │
 └──────────────────────────────────────────────────┘
 ```
 
 ## 💼 Industry Experience
 
-- 🏦 **Fintech** — digital banking platforms, anti-fraud notifications, transactional APIs (PCI-DSS)
-- 🛒 **Retail** — Carrefour Group, Sam's Club, Atacadão, Reserva — Kafka event-driven systems at scale
-- 💊 **Pharma** — Zoetis (AWS cloud cost optimization)
-- 🏭 **Industry** — Grupo Moura (industrial automation, RPA)
-- 🏛️ **Public Sector** — CNJ (90+ federal courts), ATI-PE
+- 🏦 **Banking** — Banco CSF (Grupo Carrefour), Banco ABC Brasil, Banco Money: Matera core banking, PIX, boleto, credit and Bacen regulatory
+- 🛒 **Retail** — Grupo Azzas 2154: event-driven order integration and PIX payment confirmation
+- 🏭 **Industry** — Grupo Moura: RPA for financial controllership integrated with Microsoft Dynamics AX
+- 🏛️ **Public Sector** — TRF5 (court-ordered payments and CNAB bank files), Detran-PE
 
 ## 📫 Get in touch
 
-Open to senior backend contract work with distributed teams.
+Open to senior backend work in banking and payments.
 [LinkedIn](https://linkedin.com/in/caique-neves-ferreira) · caiquenevesdesenvolvimento@gmail.com
 
 ---
@@ -93,9 +106,11 @@ Open to senior backend contract work with distributed teams.
 
 <br>
 
-**Engenheiro Backend .NET Sênior** com 14+ anos construindo sistemas distribuídos de missão crítica em fintech, varejo, saúde e setor público.
+**Desenvolvedor .NET Sênior | Core Banking e Meios de Pagamento**, com 15 anos de experiência em backend com C# e .NET.
 
-Especialista em **arquitetura orientada a eventos com Kafka**, microsserviços cloud-native em **AWS/Azure/GCP** e plataformas .NET de alta escala processando **30M+ eventos/mês**. Atualmente focado em integrar **LLMs (OpenAI)** em fluxos reais de engenharia — revisão automatizada de PRs, geração de documentos e ferramentas para desenvolvedores.
+No **Banco CSF (Grupo Carrefour)**, no **Banco ABC Brasil** e no **Banco Money**, atuei com integração ao **core bancário Matera**, **PIX**, **cobrança por boleto**, análise de crédito com birôs e **envios regulatórios ao Bacen** (base histórica de faturas, SVR e Cadastro Positivo). No TRF5, gerei arquivos de remessa no padrão **CNAB** e processei os retornos bancários de ordens de pagamento.
+
+Também projeto **arquiteturas orientadas a eventos com Kafka** na **AWS**, com **30M+ eventos/mês** e **R$ 400 mil/ano de economia** na plataforma de notificações de cartões, e uso IA (Claude, OpenAI) no dia a dia da engenharia.
 
 Recife, Brasil (UTC-3) · disponível como PJ.
 
